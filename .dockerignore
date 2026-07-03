@@ -1,0 +1,8 @@
+# Ignore cache and virtual envs
+
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
